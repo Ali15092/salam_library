@@ -2,10 +2,10 @@
 class TImages {
   TImages._();
   // -- App Logos
-  static const String darkAppLogo =
-      "assets/logos/t-store-splash-logo-black.png";
-  static const String lightAppLogo =
-      "assets/logos/t-store-splash-logo-white.png";
+  static const String darkAppLogo = "assets/logos/darkPicturev2.png";
+  static const String lightAppLogo = "assets/logos/lightIconv2.png";
+  static const String lightBook = "assets/images/lightIcon.png";
+  static const String darkBook = "assets/images/darkPicture.png";
 
   // -- Social Logos
   static const String google = "assets/logos/google-icon.png";
