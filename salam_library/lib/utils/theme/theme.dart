@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:salam_library/utils/theme/customs_theme/appbar_theme.dart';
 import 'package:salam_library/utils/theme/customs_theme/bottom_sheet_theme.dart';
 import 'package:salam_library/utils/theme/customs_theme/checkbox_theme.dart';
+import 'package:salam_library/utils/theme/customs_theme/chip_theme.dart';
 import 'package:salam_library/utils/theme/customs_theme/elevate_button_theme.dart';
 import 'package:salam_library/utils/theme/customs_theme/outline_button_theme.dart';
 import 'package:salam_library/utils/theme/customs_theme/text_field_theme.dart';
