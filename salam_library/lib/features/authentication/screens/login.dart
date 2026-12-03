@@ -19,7 +19,7 @@ class Login extends StatelessWidget {
           child: Column(
             children: [
               Column(
-                crossAxisAlignment: CrossAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Image(
                     height: 100,
@@ -28,10 +28,15 @@ class Login extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: TSizes.sm),
-
-                  MyText(paragraph: TTexts.loginTitle, width: 40),
+                  Text(
+                    TTexts.loginTitle,
+                    style: Theme.of(context).textTheme.headlineLarge,
+                  ),
                   const SizedBox(height: TSizes.sm),
-                  MyText(paragraph: TTexts.loginSubTitle, width: 12),
+                  Text(
+                    TTexts.loginSubTitle,
+                    style: Theme.of(context).textTheme.headlineSmall,
+                  ),
                 ],
               ),
               Form(
@@ -43,6 +48,8 @@ class Login extends StatelessWidget {
                         labelText: TTexts.phoneNumber,
                       ),
                     ),
+                    const SizedBox(height: TSizes.sm),
+
                     TextFormField(
                       decoration: InputDecoration(
                         prefixIcon: Icon(Icons.password),
@@ -52,22 +59,27 @@ class Login extends StatelessWidget {
                   ],
                 ),
               ),
+              const SizedBox(height: TSizes.sm),
+
               Row(
                 children: [
                   Checkbox(value: true, onChanged: (value) {}),
-                  MyText(paragraph: "remember me"),
+                  Text(TTexts.Rememberme),
                 ],
               ),
+              const SizedBox(height: TSizes.sm),
+
               SizedBox(
                 width: double.infinity,
-                child: ElevatedButton(
+                child: OutlinedButton(
                   onPressed: () {},
-                  style: ElevatedButton.styleFrom(
+                  style: OutlinedButton.styleFrom(
                     backgroundColor: TColors.buttonPrimary,
                   ),
                   child: MyText(paragraph: TTexts.login, color: Colors.white),
                 ),
               ),
+              const SizedBox(height: TSizes.sm),
               SizedBox(
                 width: double.infinity,
                 child: OutlinedButton(

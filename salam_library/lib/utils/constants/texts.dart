@@ -10,6 +10,7 @@ class TTexts {
   //authonticating
   static const String phoneNumber = "Number ";
   static const String password = "Password";
+  static const String Rememberme = "Remember me";
 
   //buttons
   static const String login = "Log In";

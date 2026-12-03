@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:salam_library/features/authentication/screens/login.dart';
+import 'package:salam_library/utils/theme/customs_theme/appbar_theme.dart';
+import 'package:salam_library/utils/theme/theme.dart';
 
 void main() {
   runApp(const App());
@@ -11,8 +13,10 @@ class App extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      theme: ThemeData(),
-      home:Login() ,
+      themeMode: ThemeMode.system,
+      theme: TAppTheme.lightTheme,
+      darkTheme: TAppTheme.darkTheme,
+      home: const Login(),
     );
   }
 }
