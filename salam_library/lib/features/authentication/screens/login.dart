@@ -39,6 +39,8 @@ class Login extends StatelessWidget {
                   ),
                 ],
               ),
+              const SizedBox(height: TSizes.xl),
+
               Form(
                 child: Column(
                   children: [
@@ -67,7 +69,7 @@ class Login extends StatelessWidget {
                   Text(TTexts.Rememberme),
                 ],
               ),
-              const SizedBox(height: TSizes.sm),
+              const SizedBox(height: TSizes.lg),
 
               SizedBox(
                 width: double.infinity,
@@ -79,7 +81,18 @@ class Login extends StatelessWidget {
                   child: MyText(paragraph: TTexts.login, color: Colors.white),
                 ),
               ),
-              const SizedBox(height: TSizes.sm),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  const Flexible(
+                    child: Divider(thickness: 0.8, indent: 16, endIndent: 8),
+                  ),
+                  Text('or', style: Theme.of(context).textTheme.bodyMedium),
+                  const Flexible(
+                    child: Divider(thickness: 0.8, indent: 8, endIndent: 16),
+                  ),
+                ],
+              ),
               SizedBox(
                 width: double.infinity,
                 child: OutlinedButton(
